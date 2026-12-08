@@ -1,8 +1,5 @@
-const button = document.getElementById("helloButton");
-const intro = document.getElementById("introduction");
-
-const sayThanks = function() {
-    intro.textContent = "Hello! Thanks for visiting my page!";
+function tampilkanPesan() {
+  const pesan = document.getElementById("greeting-msg");
+  pesan.textContent = "Hello! Thanks for visiting Ayunia's space ✨";
+  pesan.classList.add("show");
 }
-
-button.addEventListener("click", sayThanks);
