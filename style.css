@@ -1,0 +1,27 @@
+body {
+    font-family: fantasy;
+    background-color: #f0d9e4;
+    margin: 50px;
+}
+
+h1 {
+    color: #16131f;
+}
+
+h2 {
+    color: #4a2f4b;
+}
+
+p {
+    font-size: 20px;
+    color: #4a2f4b;
+}
+
+.highlight {
+    background-color: #f0d9e4;
+    padding: 30px;
+}
+
+img {
+    border-radius: 50%;
+}
