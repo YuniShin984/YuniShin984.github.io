@@ -146,3 +146,33 @@ ul {
   background: #624A72;
   color: #F8F4F0;
 }
+
+.bento-item {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bento-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(98, 74, 114, 0.25);
+}
+
+.btn, .link-pill {
+  transition: all 0.25s ease;
+}
+
+.btn:hover, .link-pill:hover {
+  transform: scale(1.04);
+}
+
+.greeting-text {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #624A72;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.greeting-text.show {
+  opacity: 1;
+}

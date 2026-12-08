@@ -37,6 +37,7 @@
         </ul>
       </div>
       <button class="btn" onclick="alert('Hello from Ayunia!')">Say Hello</button>
+      <p id="greeting-msg" class="greeting-text"></p>
     </section>
 
     <section class="bento-item span-2 bottom-box">
@@ -45,5 +46,12 @@
     </section>
 
   </main>
+    <script>
+    function tampilkanPesan() {
+      const pesan = document.getElementById("greeting-msg");
+      pesan.textContent = "Hello! Thanks for visiting Ayunia's space ✨";
+      pesan.classList.add("show");
+    }
+  </script>
 </body>
 </html>
