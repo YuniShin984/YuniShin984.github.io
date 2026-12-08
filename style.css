@@ -1,27 +1,148 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
 body {
-    font-family: fantasy;
-    background-color: #f0d9e4;
-    margin: 50px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #624A72; 
+  min-height: 100vh;
+  padding: 24px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bg-img {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.bento-grid {
+  width: 100%;
+  max-width: 520px;
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  gap: 14px;
+  align-items: stretch; 
+}
+
+.bento-item {
+  background: rgba(248, 244, 240, 0.78); 
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1.5px solid rgba(255, 255, 255, 0.75);
+  border-radius: 22px;
+  padding: 20px 22px;
+  box-shadow: 0 8px 28px rgba(98, 74, 114, 0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.span-2 {
+  grid-column: span 2; /* Membentang 2 kolom penuh */
+}
+
+.image-box {
+  padding: 0;
+  overflow: hidden;
+  position: relative;
+  min-height: 220px;
+}
+
+.image-box img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bottom-box {
+  background: rgba(243, 203, 221, 0.82); /* Blush transparan */
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bottom-box h2 {
+  margin-bottom: 0;
+}
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+  color: #624A72;
 }
 
 h1 {
-    color: #16131f;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 10px;
 }
 
 h2 {
-    color: #4a2f4b;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 8px;
 }
 
 p {
-    font-size: 20px;
-    color: #4a2f4b;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #4a3657;
 }
 
-.highlight {
-    background-color: #f0d9e4;
-    padding: 30px;
+.welcome {
+  margin-top: 6px;
+  font-weight: 500;
+  color: #624A72;
 }
 
-img {
-    border-radius: 50%;
+ul {
+  padding-left: 18px;
+  line-height: 1.65;
+  font-size: 0.9rem;
+  color: #4a3657;
+  margin-bottom: 16px;
+}
+
+.btn {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #624A72;
+  color: #F8F4F0;
+  font-weight: 600;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+.btn:hover {
+  background-color: #A98CC3;
+}
+
+.link-pill {
+  text-decoration: none;
+  background: #F8F4F0;
+  color: #624A72;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  border: 1px solid #C8B6E2;
+}
+
+.link-pill:hover {
+  background: #624A72;
+  color: #F8F4F0;
 }

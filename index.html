@@ -1,34 +1,49 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>Welcome To MY Page</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Personal Page</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
 
-     <body>
-        <h1>My Personal Page</h1>
-        <h2>About Me</h2>
-        <img src="Colombina.jpg" width="300">
-        <p>Hello! My Name Is Ayunia.
-            I am learning web devolopment.</p>
+  <img src="Colombina.jpg" alt="Background" class="bg-img" />
 
-        <p id="Introduction" class="highlight">
-            Welcome to my webpage!
-        </p>
+  <main class="bento-grid">
+    
+    <section class="bento-item span-2">
+      <h1>My Personal Page</h1>
+      <h2>About Me</h2>
+      <p>Hello! My Name is Ayunia. I am learning web development.</p>
+      <p class="welcome">Welcome to my webpage.</p>
+    </section>
 
+    <section class="bento-item image-box">
+      <img src="Columbina icon.jpg" alt="Foto Profil" />
+    </section>
+
+    <section class="bento-item">
+      <div>
         <h2>My Hobbies</h2>
         <ul>
-            <li>Reading</li>
-            <li>Playing Games</li>
-            <li>Listening To Music</li>
-            <li>Journaling</li>
+          <li>Reading</li>
+          <li>Playing Games</li>
+          <li>Listening To Music</li>
+          <li>Journalling</li>
         </ul>
+      </div>
+      <button class="btn" onclick="alert('Hello from Ayunia!')">Say Hello</button>
+    </section>
 
-        <h2>My Favorit Website</h2>
-        <a href="https://id.pinterest.com/">
-            Visit Pinterest
-        </a>
+    <section class="bento-item span-2 bottom-box">
+      <h2>My Favorite Website</h2>
+      <a href="https://pinterest.com" target="_blank" class="link-pill">Visit Pinterest</a>
+    </section>
 
-        <script scr="script.js"></script>
-     </body>
+  </main>
+</body>
 </html>
